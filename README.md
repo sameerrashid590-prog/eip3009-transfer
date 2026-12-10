@@ -1,5 +1,15 @@
 # EIP-3009 transfer with authorization
 
+## Recovered assignment
+
+The Sepolia USDC signing script comes from the domain-separator debugging session. It checks the sender, computes the domain separator and signs a transfer authorization. The script itself does not submit a transfer. The final wallet frontend source is unverified.
+
+[Open the recovered files](./original/)
+
+## Earlier upload and practice files
+
+The notes below accompanied the earlier upload. Files elsewhere in this repository include reconstructed practice examples.
+
 ## Earlier Sepolia exercise
 
 The original exercise used Sepolia USDC. The holder signed a typed transfer authorization, a separate relayer submitted it through the USDC proxy and the receiver received the tokens. The transaction link below belongs to that USDC exercise.
