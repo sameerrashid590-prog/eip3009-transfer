@@ -1,5 +1,13 @@
 # EIP-3009 transfer with authorization
 
+## Earlier Sepolia exercise
+
+The original exercise used Sepolia USDC. The holder signed a typed transfer authorization, a separate relayer submitted it through the USDC proxy and the receiver received the tokens. The transaction link below belongs to that USDC exercise.
+
+## Separate practice implementation
+
+AuthorizedToken.sol is a locally deployable practice token created later. Follow the instructions below to exercise its signature flow.
+
 This practice token implements the transferWithAuthorization flow. The holder signs the recipient, amount, time window and nonce. A relayer submits the transfer and pays gas. Run `forge test` to see the relayed transfer and duplicate-nonce rejection.
 
 ## Origin
