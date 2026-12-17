@@ -1,0 +1,10 @@
+{
+    "name": "eip3009-transfer",
+    "type": "module",
+    "scripts": {
+        "sign": "node --env-file=.env sign.mjs"
+    },
+    "dependencies": {
+        "ethers": "^6.13.0"
+    }
+}
